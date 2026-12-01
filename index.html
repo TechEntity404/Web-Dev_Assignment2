@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 0;
+        }
+
+        .dashboard-container {
+            width: 80%;
+            min-height: 80vh;
+            background-color: #ffffff;
+            border-radius: 16px;
+            padding: 3rem;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .dashboard-title {
+            font-size: 2rem;
+            color: #1a1a1a;
+            margin-bottom: 2.5rem;
+            font-weight: 700;
+        }
+
+        .dashboard-content {
+            display: flex;
+            gap: 2.5rem;
+            flex: 1;
+        }
+
+        #student-card {
+            width: 25rem;
+            padding: 2.5rem 2rem;
+            border: 2px solid #cbd5e1;
+            margin: 0 auto;
+            background-color: #f8fafc;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 30%;
+            border-radius: 50%;
+            margin-bottom: 1.5rem;
+        }
+
+        .student-name {
+            font-size: 1.5rem;
+            color: #2d3748;
+            margin-bottom: 0.75rem;
+            font-weight: 700;
+        }
+
+        .student-info {
+            font-size: 0.95rem;
+            color: #475569;
+            margin-bottom: 0.5rem;
+            line-height: 1.4;
+        }
+
+        .btn {
+            padding: 0.8em 1.5em;
+            border: 2px solid #1c1a42;
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #ffffff;
+            background-color: #1c1a42;
+            border-radius: 8px;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .dashboard {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .box {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.25rem;
+            color: #1e293b;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .project {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .item {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 1rem;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .info h4 {
+            color: #334155;
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .info p {
+            color: #64748b;
+            font-size: 0.85rem;
+        }
+
+        .status-badge {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+
+        .status-progress {
+            background-color: #dbeafe;
+            color: #1e40af;
+        }
+
+        .status-review {
+            background-color: #fef3c7;
+            color: #92400e;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem;
+        }
+
+        .stats {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .statval {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #201d55;
+        }
+
+        .statline {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-top: 0.25rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <h1 class="dashboard-title">Profile Dashboard</h1>
+        <div class="dashboard-content">
+            <div id="student-card">
+                <img src="https://img.magnific.com/free-photo/cute-cartoon-ghost-icon-rendering_23-2152026177.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Profile Picture" class="profile-img">
+                <h2 class="student-name">Anshul Jain</h2>
+                <p class="student-info"><strong>Roll No:</strong> Btech2026</p>
+                <p class="student-info"><strong>Course:</strong> Btech CSE CyberSecurity</p>
+                <p class="student-info"><strong>College:</strong> Krmu University</p>
+                <button class="btn">View Profile</button>
+            </div>
+            <div class="dashboard">
+                <div class="box">
+                    <h3 class="section-title">Stats</h3>
+                    <div class="stats-grid">
+                        <div class="stats">
+                            <div class="statval">12</div>
+                            <div class="statline">Active Projects</div>
+                        </div>
+                        <div class="stats">
+                            <div class="statval">120+</div>
+                            <div class="statline">Hours Tracked</div>
+                        </div>
+                        <div class="stats">
+                            <div class="statval">94%</div>
+                            <div class="statline">Success Rate</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="box">
+                    <h3 class="section-title">Ongoing Projects</h3>
+                    <div class="project">
+                        <div class="item">
+                            <div class="info">
+                                <h4>E-Commerce Mobile Application</h4>
+                                <p>Updated 2 hours ago </p>
+                            </div>
+                            <span class="status-badge status-progress">In Progress</span>
+                        </div>
+                        <div class="item">
+                            <div class="info">
+                                <h4>Open CV attendance system</h4>
+                                <p>Updated 1 day ago </p>
+                            </div>
+                            <span class="status-badge status-review">In Review</span>
+                        </div>
+                        <div class="item">
+                            <div class="info">
+                                <h4>SaaS Analytics Dashboard UI</h4>
+                                <p>Updated 3 days ago </p>
+                            </div>
+                            <span class="status-badge status-progress">In Progress</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
